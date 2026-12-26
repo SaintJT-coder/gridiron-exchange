@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T01:50:28.232Z",
+  "generatedAt": "2026-12-26T08:00:34.748Z",
   "season": 2026,
   "players": [
     {
@@ -333,19 +333,19 @@
         },
         "401873153": {
           "value": 14.94336432,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873158": {
           "value": 17.16552058,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873178": {
           "value": 19.61126778,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -353,7 +353,7 @@
       "complete": true,
       "quoteDate": "2026-12-22T01:15:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -704,13 +704,13 @@
         },
         "401873161": {
           "value": 23.82627101,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873181": {
           "value": 24.04825305,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -718,7 +718,7 @@
       "complete": true,
       "quoteDate": "2026-12-25T21:30:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -877,19 +877,19 @@
         },
         "401873149": {
           "value": 0,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873156": {
           "value": 0,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873183": {
           "value": 0,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -978,7 +978,7 @@
           "projectionSource": "historical-archive"
         }
       ],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -1287,19 +1287,19 @@
         },
         "401873147": {
           "value": 19.66396995,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873163": {
           "value": 20.15403083,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873173": {
           "value": 19.60435719,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -1307,7 +1307,7 @@
       "complete": true,
       "quoteDate": "2026-12-21T01:20:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -1634,19 +1634,19 @@
         },
         "401873145": {
           "value": 20.58955892,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873156": {
           "value": 21.13679877,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873174": {
           "value": 19.82138624,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -1654,7 +1654,7 @@
       "complete": true,
       "quoteDate": "2026-12-20T18:00:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -1951,13 +1951,13 @@
         },
         "401873170": {
           "value": 0,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873182": {
           "value": 0,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -2046,7 +2046,7 @@
           "projectionSource": "historical-archive"
         }
       ],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -2373,19 +2373,19 @@
         },
         "401873154": {
           "value": 19.61085541,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873165": {
           "value": 20.76072941,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873175": {
           "value": 20.31552704,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -2393,7 +2393,7 @@
       "complete": true,
       "quoteDate": "2026-12-20T21:25:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -2624,19 +2624,19 @@
         },
         "401873151": {
           "value": 13.06973937,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873163": {
           "value": 11.70620626,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873181": {
           "value": 12.52896255,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -2725,7 +2725,7 @@
           "projectionSource": "historical-archive"
         }
       ],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -3016,19 +3016,19 @@
         },
         "401873145": {
           "value": 13.96136705,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873156": {
           "value": 14.34097758,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873174": {
           "value": 13.4079,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -3036,7 +3036,7 @@
       "complete": true,
       "quoteDate": "2026-12-20T18:00:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -3357,19 +3357,19 @@
         },
         "401873153": {
           "value": 13.10264224,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873170": {
           "value": 13.31648642,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873184": {
           "value": 13.56569571,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -3377,7 +3377,7 @@
       "complete": true,
       "quoteDate": "2026-12-18T01:15:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -3710,19 +3710,19 @@
         },
         "401873153": {
           "value": 12.00469989,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873158": {
           "value": 12.42788471,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873178": {
           "value": 12.98836967,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -3730,7 +3730,7 @@
       "complete": true,
       "quoteDate": "2026-12-22T01:15:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -3924,13 +3924,13 @@
         },
         "401873170": {
           "value": 0,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873182": {
           "value": 0,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -3938,7 +3938,7 @@
       "complete": true,
       "quoteDate": "2026-10-11T13:30:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     },
     {
@@ -4259,19 +4259,19 @@
         },
         "401873153": {
           "value": 19.5874277,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 16
         },
         "401873170": {
           "value": 23.10797483,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 17
         },
         "401873184": {
           "value": 22.95627217,
-          "capturedAt": "2026-12-26T01:50:28.232Z",
+          "capturedAt": "2026-12-26T08:00:34.748Z",
           "season": 2026,
           "week": 18
         }
@@ -4279,61 +4279,44 @@
       "complete": true,
       "quoteDate": "2026-12-18T01:15:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-26T01:50:28.232Z",
+      "checkedThrough": "2026-12-26T08:00:34.748Z",
       "error": null
     }
   ],
   "schedule": [
     {
-      "id": "401873143",
-      "date": "2026-12-26T01:15Z",
+      "id": "401873145",
+      "date": "2026-12-26T21:30Z",
       "season": 2026,
       "seasonType": "2",
       "week": 16,
-      "state": "in",
+      "state": "pre",
       "completed": false,
-      "status": "0:32 - 1st",
+      "status": "12/26 - 4:30 PM EST",
       "teams": [
-        "26",
-        "14"
+        "11",
+        "4"
       ],
-      "matchup": "LAR @ SEA",
-      "home": "SEA",
-      "away": "LAR"
+      "matchup": "CIN @ IND",
+      "home": "IND",
+      "away": "CIN"
     },
     {
-      "id": "401873141",
-      "date": "2026-12-25T18:00Z",
+      "id": "401873147",
+      "date": "2026-12-27T01:00Z",
       "season": 2026,
       "seasonType": "2",
       "week": 16,
-      "state": "post",
-      "completed": true,
-      "status": "Final",
+      "state": "pre",
+      "completed": false,
+      "status": "12/26 - 8:00 PM EST",
       "teams": [
-        "3",
-        "9"
+        "16",
+        "28"
       ],
-      "matchup": "GB @ CHI",
-      "home": "CHI",
-      "away": "GB"
-    },
-    {
-      "id": "401873142",
-      "date": "2026-12-25T21:30Z",
-      "season": 2026,
-      "seasonType": "2",
-      "week": 16,
-      "state": "post",
-      "completed": true,
-      "status": "Final",
-      "teams": [
-        "7",
-        "2"
-      ],
-      "matchup": "BUF @ DEN",
-      "home": "DEN",
-      "away": "BUF"
+      "matchup": "WSH @ MIN",
+      "home": "MIN",
+      "away": "WSH"
     },
     {
       "id": "401872656",
@@ -8161,38 +8144,55 @@
       "away": "HOU"
     },
     {
-      "id": "401873145",
-      "date": "2026-12-26T21:30Z",
+      "id": "401873141",
+      "date": "2026-12-25T18:00Z",
       "season": 2026,
       "seasonType": "2",
       "week": 16,
-      "state": "pre",
-      "completed": false,
-      "status": "12/26 - 4:30 PM EST",
+      "state": "post",
+      "completed": true,
+      "status": "Final",
       "teams": [
-        "11",
-        "4"
+        "3",
+        "9"
       ],
-      "matchup": "CIN @ IND",
-      "home": "IND",
-      "away": "CIN"
+      "matchup": "GB @ CHI",
+      "home": "CHI",
+      "away": "GB"
     },
     {
-      "id": "401873147",
-      "date": "2026-12-27T01:00Z",
+      "id": "401873142",
+      "date": "2026-12-25T21:30Z",
       "season": 2026,
       "seasonType": "2",
       "week": 16,
-      "state": "pre",
-      "completed": false,
-      "status": "12/26 - 8:00 PM EST",
+      "state": "post",
+      "completed": true,
+      "status": "Final",
       "teams": [
-        "16",
-        "28"
+        "7",
+        "2"
       ],
-      "matchup": "WSH @ MIN",
-      "home": "MIN",
-      "away": "WSH"
+      "matchup": "BUF @ DEN",
+      "home": "DEN",
+      "away": "BUF"
+    },
+    {
+      "id": "401873143",
+      "date": "2026-12-26T01:15Z",
+      "season": 2026,
+      "seasonType": "2",
+      "week": 16,
+      "state": "post",
+      "completed": true,
+      "status": "Final",
+      "teams": [
+        "26",
+        "14"
+      ],
+      "matchup": "LAR @ SEA",
+      "home": "SEA",
+      "away": "LAR"
     },
     {
       "id": "401873146",
