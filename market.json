@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T00:17:04.578Z",
+  "generatedAt": "2026-12-28T07:01:55.308Z",
   "season": 2026,
   "players": [
     {
@@ -8,8 +8,8 @@
       "name": "Patrick Mahomes",
       "team": "KC",
       "position": "QB",
-      "price": 131.58,
-      "change": -5.87,
+      "price": 130.85,
+      "change": -0.55,
       "trend": [
         5,
         7,
@@ -274,6 +274,24 @@
           "projectionSource": "pregame",
           "projectionCapturedAt": "2026-12-21T23:40:07.914Z",
           "settledAt": "2026-12-22T11:52:37.324Z"
+        },
+        {
+          "id": "401873153",
+          "season": 2026,
+          "date": "2026-12-27T21:25:00.000+00:00",
+          "week": 16,
+          "matchup": "vs SF",
+          "result": "W 20-9",
+          "points": 13.84,
+          "baseline": 14.9539489,
+          "before": 131.58,
+          "price": 130.85,
+          "delta": -0.73,
+          "change": -0.55,
+          "settlement": "settled",
+          "projectionSource": "pregame",
+          "projectionCapturedAt": "2026-12-27T20:36:23.703Z",
+          "settledAt": "2026-12-28T07:01:55.308Z"
         }
       ],
       "snapshots": {
@@ -338,22 +356,22 @@
           "week": 16
         },
         "401873158": {
-          "value": 17.16551164,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 16.81060844,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873178": {
-          "value": 19.61126778,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 18.84604606,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
       },
       "complete": true,
-      "quoteDate": "2026-12-22T01:15:00.000+00:00",
+      "quoteDate": "2026-12-27T21:25:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -703,14 +721,14 @@
           "week": 16
         },
         "401873161": {
-          "value": 23.82627101,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 23.36880886,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873181": {
-          "value": 24.04819203,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 23.00426695,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
@@ -718,7 +736,7 @@
       "complete": true,
       "quoteDate": "2026-12-25T21:30:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -883,13 +901,13 @@
         },
         "401873156": {
           "value": 0,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873183": {
           "value": 0,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
@@ -978,7 +996,7 @@
           "projectionSource": "historical-archive"
         }
       ],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -1310,14 +1328,14 @@
           "week": 16
         },
         "401873163": {
-          "value": 20.15403083,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 18.66191639,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873173": {
-          "value": 19.60435719,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 18.37609322,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
@@ -1325,7 +1343,7 @@
       "complete": true,
       "quoteDate": "2026-12-27T01:00:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -1675,14 +1693,14 @@
           "week": 16
         },
         "401873156": {
-          "value": 21.17151241,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 20.97669666,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873174": {
-          "value": 19.82136715,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 19.7892135,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
@@ -1690,7 +1708,7 @@
       "complete": true,
       "quoteDate": "2026-12-26T21:30:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -1987,13 +2005,13 @@
         },
         "401873170": {
           "value": 0,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873182": {
           "value": 0,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
@@ -2082,7 +2100,7 @@
           "projectionSource": "historical-archive"
         }
       ],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -2090,8 +2108,8 @@
       "name": "CeeDee Lamb",
       "team": "DAL",
       "position": "WR",
-      "price": 117.56,
-      "change": -8.12,
+      "price": 112.62,
+      "change": -4.2,
       "trend": [
         4,
         6,
@@ -2356,6 +2374,24 @@
           "projectionSource": "pregame",
           "projectionCapturedAt": "2026-12-20T18:56:22.674Z",
           "settledAt": "2026-12-21T01:22:34.345Z"
+        },
+        {
+          "id": "401873154",
+          "season": 2026,
+          "date": "2026-12-28T01:20:00.000+00:00",
+          "week": 16,
+          "matchup": "vs JAX",
+          "result": "L 30-24",
+          "points": 11.2,
+          "baseline": 19.61085541,
+          "before": 117.56,
+          "price": 112.62,
+          "delta": -4.94,
+          "change": -4.2,
+          "settlement": "settled",
+          "projectionSource": "pregame",
+          "projectionCapturedAt": "2026-12-28T00:17:04.578Z",
+          "settledAt": "2026-12-28T07:01:55.308Z"
         }
       ],
       "snapshots": {
@@ -2414,22 +2450,22 @@
           "week": 16
         },
         "401873165": {
-          "value": 20.76077854,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 20.71839523,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873175": {
-          "value": 20.31552704,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 20.32024332,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
       },
       "complete": true,
-      "quoteDate": "2026-12-20T21:25:00.000+00:00",
+      "quoteDate": "2026-12-28T01:20:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -2683,14 +2719,14 @@
           "week": 16
         },
         "401873163": {
-          "value": 11.70624431,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 12.61661238,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873181": {
-          "value": 12.52697208,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 12.93444377,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
@@ -2779,7 +2815,7 @@
           "projectionSource": "historical-archive"
         }
       ],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -3093,14 +3129,14 @@
           "week": 16
         },
         "401873156": {
-          "value": 14.3643926,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 14.28368642,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873174": {
-          "value": 13.40788717,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 13.44616784,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
@@ -3108,7 +3144,7 @@
       "complete": true,
       "quoteDate": "2026-12-26T21:30:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -3116,8 +3152,8 @@
       "name": "George Kittle",
       "team": "SF",
       "position": "TE",
-      "price": 75.75,
-      "change": -0.15,
+      "price": 72.57,
+      "change": -4.2,
       "trend": [
         3,
         4,
@@ -3382,6 +3418,24 @@
           "projectionSource": "pregame",
           "projectionCapturedAt": "2026-12-17T22:36:00.843Z",
           "settledAt": "2026-12-18T07:23:39.394Z"
+        },
+        {
+          "id": "401873153",
+          "season": 2026,
+          "date": "2026-12-27T21:25:00.000+00:00",
+          "week": 16,
+          "matchup": "@ KC",
+          "result": "L 20-9",
+          "points": 4.7,
+          "baseline": 13.10264224,
+          "before": 75.75,
+          "price": 72.57,
+          "delta": -3.18,
+          "change": -4.2,
+          "settlement": "settled",
+          "projectionSource": "pregame",
+          "projectionCapturedAt": "2026-12-27T20:36:23.703Z",
+          "settledAt": "2026-12-28T07:01:55.308Z"
         }
       ],
       "snapshots": {
@@ -3434,22 +3488,22 @@
           "week": 16
         },
         "401873170": {
-          "value": 13.31648642,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 12.3023681,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873184": {
-          "value": 13.56355013,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 12.78161488,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
       },
       "complete": true,
-      "quoteDate": "2026-12-18T01:15:00.000+00:00",
+      "quoteDate": "2026-12-27T21:25:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -3458,7 +3512,7 @@
       "team": "KC",
       "position": "TE",
       "price": 94.73,
-      "change": -0.19,
+      "change": 0,
       "trend": [
         9,
         8,
@@ -3723,6 +3777,24 @@
           "projectionSource": "pregame",
           "projectionCapturedAt": "2026-12-21T23:40:07.914Z",
           "settledAt": "2026-12-22T11:52:37.324Z"
+        },
+        {
+          "id": "401873153",
+          "season": 2026,
+          "date": "2026-12-27T21:25:00.000+00:00",
+          "week": 16,
+          "matchup": "vs SF",
+          "result": "W 20-9",
+          "points": 12,
+          "baseline": 12.0020078,
+          "before": 94.73,
+          "price": 94.73,
+          "delta": 0,
+          "change": 0,
+          "settlement": "settled",
+          "projectionSource": "pregame",
+          "projectionCapturedAt": "2026-12-27T20:36:23.703Z",
+          "settledAt": "2026-12-28T07:01:55.308Z"
         }
       ],
       "snapshots": {
@@ -3787,22 +3859,22 @@
           "week": 16
         },
         "401873158": {
-          "value": 12.42788471,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 13.86526958,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873178": {
-          "value": 12.98836967,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 14.32369213,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
       },
       "complete": true,
-      "quoteDate": "2026-12-22T01:15:00.000+00:00",
+      "quoteDate": "2026-12-27T21:25:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -3996,13 +4068,13 @@
         },
         "401873170": {
           "value": 0,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873182": {
           "value": 0,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
@@ -4010,7 +4082,7 @@
       "complete": true,
       "quoteDate": "2026-10-11T13:30:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     },
     {
@@ -4018,8 +4090,8 @@
       "name": "Christian McCaffrey",
       "team": "SF",
       "position": "RB",
-      "price": 125.8,
-      "change": 3.39,
+      "price": 119.58,
+      "change": -4.94,
       "trend": [
         5,
         6,
@@ -4284,6 +4356,24 @@
           "projectionSource": "pregame",
           "projectionCapturedAt": "2026-12-17T22:36:00.843Z",
           "settledAt": "2026-12-18T07:23:39.394Z"
+        },
+        {
+          "id": "401873153",
+          "season": 2026,
+          "date": "2026-12-27T21:25:00.000+00:00",
+          "week": 16,
+          "matchup": "@ KC",
+          "result": "L 20-9",
+          "points": 9.7,
+          "baseline": 19.5874277,
+          "before": 125.8,
+          "price": 119.58,
+          "delta": -6.22,
+          "change": -4.94,
+          "settlement": "settled",
+          "projectionSource": "pregame",
+          "projectionCapturedAt": "2026-12-27T20:36:23.703Z",
+          "settledAt": "2026-12-28T07:01:55.308Z"
         }
       ],
       "snapshots": {
@@ -4336,178 +4426,42 @@
           "week": 16
         },
         "401873170": {
-          "value": 23.10797483,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 22.38261441,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 17
         },
         "401873184": {
-          "value": 22.95417717,
-          "capturedAt": "2026-12-28T00:17:04.578Z",
+          "value": 23.24484892,
+          "capturedAt": "2026-12-28T07:01:55.308Z",
           "season": 2026,
           "week": 18
         }
       },
       "complete": true,
-      "quoteDate": "2026-12-18T01:15:00.000+00:00",
+      "quoteDate": "2026-12-27T21:25:00.000+00:00",
       "archive": [],
-      "checkedThrough": "2026-12-28T00:17:04.578Z",
+      "checkedThrough": "2026-12-28T07:01:55.308Z",
       "error": null
     }
   ],
   "schedule": [
     {
-      "id": "401873153",
-      "date": "2026-12-27T21:25Z",
-      "season": 2026,
-      "seasonType": "2",
-      "week": 16,
-      "state": "in",
-      "completed": false,
-      "status": "1:56 - 4th",
-      "teams": [
-        "12",
-        "25"
-      ],
-      "matchup": "SF @ KC",
-      "home": "KC",
-      "away": "SF"
-    },
-    {
-      "id": "401873146",
-      "date": "2026-12-27T18:00Z",
-      "season": 2026,
-      "seasonType": "2",
-      "week": 16,
-      "state": "post",
-      "completed": true,
-      "status": "Final",
-      "teams": [
-        "1",
-        "27"
-      ],
-      "matchup": "TB @ ATL",
-      "home": "ATL",
-      "away": "TB"
-    },
-    {
-      "id": "401873150",
-      "date": "2026-12-27T18:00Z",
-      "season": 2026,
-      "seasonType": "2",
-      "week": 16,
-      "state": "post",
-      "completed": true,
-      "status": "Final",
-      "teams": [
-        "15",
-        "24"
-      ],
-      "matchup": "LAC @ MIA",
-      "home": "MIA",
-      "away": "LAC"
-    },
-    {
-      "id": "401873148",
-      "date": "2026-12-27T18:00Z",
-      "season": 2026,
-      "seasonType": "2",
-      "week": 16,
-      "state": "post",
-      "completed": true,
-      "status": "Final",
-      "teams": [
-        "18",
-        "22"
-      ],
-      "matchup": "ARI @ NO",
-      "home": "NO",
-      "away": "ARI"
-    },
-    {
-      "id": "401873151",
-      "date": "2026-12-27T18:00Z",
-      "season": 2026,
-      "seasonType": "2",
-      "week": 16,
-      "state": "post",
-      "completed": true,
-      "status": "Final",
-      "teams": [
-        "20",
-        "17"
-      ],
-      "matchup": "NE @ NYJ",
-      "home": "NYJ",
-      "away": "NE"
-    },
-    {
-      "id": "401873144",
-      "date": "2026-12-27T18:00Z",
-      "season": 2026,
-      "seasonType": "2",
-      "week": 16,
-      "state": "post",
-      "completed": true,
-      "status": "Final",
-      "teams": [
-        "23",
-        "29"
-      ],
-      "matchup": "CAR @ PIT",
-      "home": "PIT",
-      "away": "CAR"
-    },
-    {
-      "id": "401873149",
-      "date": "2026-12-27T18:00Z",
-      "season": 2026,
-      "seasonType": "2",
-      "week": 16,
-      "state": "post",
-      "completed": true,
-      "status": "Final/OT",
-      "teams": [
-        "33",
-        "5"
-      ],
-      "matchup": "CLE @ BAL",
-      "home": "BAL",
-      "away": "CLE"
-    },
-    {
-      "id": "401873152",
-      "date": "2026-12-27T21:05Z",
-      "season": 2026,
-      "seasonType": "2",
-      "week": 16,
-      "state": "post",
-      "completed": true,
-      "status": "Final",
-      "teams": [
-        "13",
-        "10"
-      ],
-      "matchup": "TEN @ LV",
-      "home": "LV",
-      "away": "TEN"
-    },
-    {
-      "id": "401873154",
-      "date": "2026-12-28T01:20Z",
+      "id": "401873155",
+      "date": "2026-12-29T01:15Z",
       "season": 2026,
       "seasonType": "2",
       "week": 16,
       "state": "pre",
       "completed": false,
-      "status": "12/27 - 8:20 PM EST",
+      "status": "12/28 - 8:15 PM EST",
       "teams": [
-        "6",
-        "30"
+        "8",
+        "19"
       ],
-      "matchup": "JAX @ DAL",
-      "home": "DAL",
-      "away": "JAX"
+      "matchup": "NYG @ DET",
+      "home": "DET",
+      "away": "NYG"
     },
     {
       "id": "401872656",
@@ -8420,21 +8374,157 @@
       "away": "WSH"
     },
     {
-      "id": "401873155",
-      "date": "2026-12-29T01:15Z",
+      "id": "401873146",
+      "date": "2026-12-27T18:00Z",
       "season": 2026,
       "seasonType": "2",
       "week": 16,
-      "state": "pre",
-      "completed": false,
-      "status": "12/28 - 8:15 PM EST",
+      "state": "post",
+      "completed": true,
+      "status": "Final",
       "teams": [
-        "8",
-        "19"
+        "1",
+        "27"
       ],
-      "matchup": "NYG @ DET",
-      "home": "DET",
-      "away": "NYG"
+      "matchup": "TB @ ATL",
+      "home": "ATL",
+      "away": "TB"
+    },
+    {
+      "id": "401873150",
+      "date": "2026-12-27T18:00Z",
+      "season": 2026,
+      "seasonType": "2",
+      "week": 16,
+      "state": "post",
+      "completed": true,
+      "status": "Final",
+      "teams": [
+        "15",
+        "24"
+      ],
+      "matchup": "LAC @ MIA",
+      "home": "MIA",
+      "away": "LAC"
+    },
+    {
+      "id": "401873148",
+      "date": "2026-12-27T18:00Z",
+      "season": 2026,
+      "seasonType": "2",
+      "week": 16,
+      "state": "post",
+      "completed": true,
+      "status": "Final",
+      "teams": [
+        "18",
+        "22"
+      ],
+      "matchup": "ARI @ NO",
+      "home": "NO",
+      "away": "ARI"
+    },
+    {
+      "id": "401873151",
+      "date": "2026-12-27T18:00Z",
+      "season": 2026,
+      "seasonType": "2",
+      "week": 16,
+      "state": "post",
+      "completed": true,
+      "status": "Final",
+      "teams": [
+        "20",
+        "17"
+      ],
+      "matchup": "NE @ NYJ",
+      "home": "NYJ",
+      "away": "NE"
+    },
+    {
+      "id": "401873144",
+      "date": "2026-12-27T18:00Z",
+      "season": 2026,
+      "seasonType": "2",
+      "week": 16,
+      "state": "post",
+      "completed": true,
+      "status": "Final",
+      "teams": [
+        "23",
+        "29"
+      ],
+      "matchup": "CAR @ PIT",
+      "home": "PIT",
+      "away": "CAR"
+    },
+    {
+      "id": "401873149",
+      "date": "2026-12-27T18:00Z",
+      "season": 2026,
+      "seasonType": "2",
+      "week": 16,
+      "state": "post",
+      "completed": true,
+      "status": "Final/OT",
+      "teams": [
+        "33",
+        "5"
+      ],
+      "matchup": "CLE @ BAL",
+      "home": "BAL",
+      "away": "CLE"
+    },
+    {
+      "id": "401873152",
+      "date": "2026-12-27T21:05Z",
+      "season": 2026,
+      "seasonType": "2",
+      "week": 16,
+      "state": "post",
+      "completed": true,
+      "status": "Final",
+      "teams": [
+        "13",
+        "10"
+      ],
+      "matchup": "TEN @ LV",
+      "home": "LV",
+      "away": "TEN"
+    },
+    {
+      "id": "401873153",
+      "date": "2026-12-27T21:25Z",
+      "season": 2026,
+      "seasonType": "2",
+      "week": 16,
+      "state": "post",
+      "completed": true,
+      "status": "Final",
+      "teams": [
+        "12",
+        "25"
+      ],
+      "matchup": "SF @ KC",
+      "home": "KC",
+      "away": "SF"
+    },
+    {
+      "id": "401873154",
+      "date": "2026-12-28T01:20Z",
+      "season": 2026,
+      "seasonType": "2",
+      "week": 16,
+      "state": "post",
+      "completed": true,
+      "status": "Final",
+      "teams": [
+        "6",
+        "30"
+      ],
+      "matchup": "JAX @ DAL",
+      "home": "DAL",
+      "away": "JAX"
     },
     {
       "id": "401873156",
